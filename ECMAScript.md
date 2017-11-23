@@ -1,0 +1,1 @@
+There is an older attempt for implementing ECMAScript so far. It is located in [https://github.com/phorward/unicc/blob/develop/templates/javascript.tlt](javascript.tlt).
