@@ -1,0 +1,12 @@
+# Version 1.3
+
+- Production level [[Python]] target
+- Development level [[Go]] target
+- Development level [[ECMAScript]] target
+
+# Version 2
+
+Please see [[UniCC v2]].
+
+- Reuse most code of the previous targets
+- New [[grammar definition language|UniCC v2]] with both tree definition and parser programming methods
