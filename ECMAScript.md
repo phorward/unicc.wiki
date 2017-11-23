@@ -1,1 +1,1 @@
-There is an older attempt for implementing ECMAScript so far. It is located in [https://github.com/phorward/unicc/blob/develop/templates/javascript.tlt](javascript.tlt).
+There is an older attempt for implementing ECMAScript so far. It is located in [javascript.tlt](https://github.com/phorward/unicc/blob/develop/templates/javascript.tlt).
