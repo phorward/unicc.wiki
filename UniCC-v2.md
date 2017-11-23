@@ -1,7 +1,3 @@
-General collection of ideas, scribbles and snippets.
-
-## UniCC v2
-
 - Influences by [liphorward](https://github.com/phorward/phorward)/[pynetree](https://github.com/phorward/pynetree)
 - Still hold semantic actions as well as directed AST nodes, which can later evolve to functions.
 - Whitespace sensitivity shall be supported
