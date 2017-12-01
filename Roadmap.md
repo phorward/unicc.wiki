@@ -1,3 +1,7 @@
+# Version 1.2
+
+- Refactoring all LIST* data structures into plist and parray data structures from [[libphorward]].
+
 # Version 1.3
 
 - Production level [[Python]] target
