@@ -9,4 +9,6 @@ In UniCC v1.2 it is important that the correct indention level is satisfied, so 
          print("the right way")*]
 ```
 
+will fail, because indentation is not met. In a future version of UniCC, this may be handled by using special indentation guide tags on target codes.
+
 Help and support on the Python target is highly appreciated.
