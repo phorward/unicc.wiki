@@ -1,30 +1,42 @@
-- Influences by [liphorward](https://github.com/phorward/phorward)/[pynetree](https://github.com/phorward/pynetree)
+This is what's planned to become UniCC v2:
+
+![UniCCv2 components figure](http://phorward.info/unicc2/photo_2017-12-07_20-54-35.jpg)
+
+- Influences by [liphorward](https://github.com/phorward/phorward) and [pynetree](https://github.com/phorward/pynetree)
 - Still hold semantic actions as well as directed AST nodes, which can later evolve to functions.
 - Whitespace sensitivity shall be supported
+
+There are notable changes to the grammar definitions:
+
+- No more semicolons required!
+- Terminal symbols are always defined by an upper-case starting letter
+- Nonterminals are always defined by an lower-case starting letter
+- := and = define AST construction operators
+- The target language for grammars only using AST constructs may be defined at the command-line, but MUST be defined in the input file if the file contains semantic code blocks
 
 Scribble for a language-independent AST-based definition:
 
 ```
 %ignore         ' \t'+
-integer         [0-9]+                       = int
+Integer         := [0-9]+
 
 %left           '+' '-'
 %left           '*' '/'
 
 //Defining the grammar
-calculator$     : expression                 = expr
+calculator$     := expression
 expression      : expression '+' expression  = add
                 | expression '-' expression  = sub
                 | expression '*' expression  = mul
                 | expression '/' expression  = div
                 | '(' expression ')'
-                | integer
+                | Integer
 ```
-Classic, semantic-based actions
+Example draft for a classic, semantic-based actions grammar.
 ```
 %target         python
 %ignore         ' \t'+
-integer         [0-9]+                           {{- @@ = int(@1) -}}
+Integer         : [0-9]+                         {{- @@ = int(@1) -}}
 
 %left           '+' '-'
 %left           '*' '/'
@@ -36,5 +48,5 @@ expression      : expression:l '+' expression:r  {{- @@ = @l + @r -}}
                 | expression:l '*' expression:r  {{- @@ = @l * @r -}}
                 | expression:l '/' expression:r  {{- @@ = @l / @r -}}
                 | '(' expression ')'
-                | integer
+                | Integer
 ```
