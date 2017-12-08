@@ -1,12 +1,14 @@
-This is what's planned to become UniCC v2:
-
-![UniCCv2 components figure](http://phorward.info/unicc2/photo_2017-12-07_20-54-35.jpg)
+This page serves as an drafting scrabble for an upcoming version 2 of the UniCC parser generator.
 
 - Influences by [liphorward](https://github.com/phorward/phorward) and [pynetree](https://github.com/phorward/pynetree)
 - Still hold semantic actions as well as directed AST nodes, which can later evolve to functions.
-- Whitespace sensitivity shall be supported
+- Whitespace sensitivity shall be supported.
+- Re-using the C and Python templates from UniCC v1 with only a few modifications.
 
-There are notable changes to the grammar definitions:
+This is what's planned to become UniCC v2:
+![UniCCv2 components figure](http://phorward.info/unicc2/photo_2017-12-07_20-54-35.jpg)
+
+Notable changes to the grammar definitions are:
 
 - No more semicolons required!
 - Terminal symbols are always defined by an upper-case starting letter
