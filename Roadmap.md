@@ -1,17 +1,18 @@
-# Version 1.3
+# Version 1.3 (develop)
 
-- Refactoring all LIST* data structures into plist and parray data structures from [[libphorward]].
+- AST notations
+- Enhanged [[C]] target
+- Production level [[Python]] target
+- Internal refactoring to use [[libphorward]] data structures
 
 # Version 1.4
 
-- Production level [[Python]] target
-- Development level [[Go]] target
 - Development level [[ECMAScript]] target
+
+# Version 1.5
+
+- Development level [[Go]] target
 
 # Version 2
 
 Please see [[UniCC v2]].
-
-- Reuse most code of the previous targets
-- Remove the XML code generator
-- New [[grammar definition language|UniCC v2]] with both tree definition and parser programming methods
