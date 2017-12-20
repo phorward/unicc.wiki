@@ -5,6 +5,7 @@ This page serves as an drafting scrabble for an upcoming version 2 of the UniCC 
 - Whitespace sensitivity shall be supported.
 - Re-using the C and Python templates from UniCC v1 with only a few modifications.
 - Parser interpreter for grammar prototyping, testing and research.
+- Turning targets into GLR parsers.
 
 This is what's planned to become UniCC v2:
 ![UniCCv2 components figure](http://phorward.info/unicc2/photo_2017-12-07_20-54-35.jpg)
@@ -15,7 +16,7 @@ Notable changes to the grammar definitions are:
   - No more semicolons
   - Colons (:) instead of arrows (->)
   - := and = define AST construction operators
-  - Hashes as comments (#)
+  - Next to // and /*...*/, also support of hashes as comments (#)
 - Terminal symbol-specific
   - "leaf-generating string", 'string', /regular expression/, [character class], [^negated character class]
   - Other semantic meaning for '...' and "..." like with pynetree/phorward:
