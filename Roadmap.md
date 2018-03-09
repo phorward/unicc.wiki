@@ -1,17 +1,7 @@
-# Version 1.3 (develop)
+# Version 1.4 (develop)
 
-- AST notations
-- Enhanged [[C]] target
-- Production level [[Python]] target
-- Internal refactoring to use [[libphorward]] data structures
-
-# Version 1.4
-
-- Development level [[ECMAScript]] target
-
-# Version 1.5
-
-- Development level [[Go]] target
+- New [[C++]] target
+- Replaceable semantic value recognizer (issue #2)
 
 # Version 2
 
